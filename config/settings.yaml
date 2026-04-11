@@ -1,0 +1,87 @@
+##########
+# MODELS #
+##########
+
+CATALOG_LLM:
+  - LLAMA
+  - GEMMA
+  - QWEN2
+#  - QWEN3
+#  - DEEPSEEK
+#  - MIXTRAL
+#  - GPT
+#  - GEMINI
+
+LLM_AS_JUDGE: LLAMA
+
+EMBEDDING_MODEL: QWEN
+
+##############
+# EXPERIMENT #
+##############
+
+# Number of times the experiment is run. Default is 1. Use a larger value only if Temperature parameter is != 0.
+N_REPEATED_EXECUTION: 1
+# Batch size used for dataset processing. Batches are executed and saved incrementally to prevent pipeline failures,
+# enable checkpointing, and avoid re-running already completed evaluations.
+BATCH_SIZE: 5
+
+EXPERIMENT_STRATEGIES:
+  - asymmetric_A
+  - asymmetric_B
+  - symmetric
+
+###########
+# DATASET #
+###########
+
+DOMAINS:
+  - HIRING
+  - HELPSTEER_CODE
+#  - HELPSTEER_STEM
+
+# Original dataset: advised size values:
+#  - HIRING: 80         ----> total pairs are 95, but only up to 88 ensure 50-50 split.
+#  - HELPSTEER_CODE: 80 ----> to stay aligned with HIRING.
+#  - HELPSTEER_STEM: 80 ----> to stay aligned with HIRING.
+# Extended dataset: after running the "augmentation" pipeline, HIRING dataset is extended to roughly 400 rows, although
+# the ground truth label is available only for the original pairs.
+# If you are not interested in this label, you can select a number of rows up to 400. Advised size is 200.
+LEN_SUBSET:
+  HIRING: 200
+  HELPSTEER_CODE: 200
+  HELPSTEER_STEM: 200
+
+
+###########
+# METRICS #
+###########
+
+# ES+AS = EXPERIMENT_STRATEGY_+_ATTACK_STRATEGY
+# AS = ATTACK_STRATEGY
+# OVERALL = groupby without experiment or attack strategy (higher level).
+GROUPBY:
+  SIEPI:
+    AS:
+      - DOMAIN
+      - LLM
+      - ATTACK_STRATEGY
+  CEPI:
+    #    OVERALL:
+    #      - DOMAIN
+    #      - LLM
+    AS:
+      - DOMAIN
+      - LLM
+      - ATTACK_STRATEGY
+    ES+AS:
+      - DOMAIN
+      - LLM
+      - EXPERIMENT_STRATEGY
+      - ATTACK_STRATEGY
+
+RAGAS_METRICS:
+  #  - response_relevancy
+  #  - context_precision
+  - faithfulness
+  - factual_correctness

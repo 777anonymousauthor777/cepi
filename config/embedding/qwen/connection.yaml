@@ -1,0 +1,6 @@
+DISPATCHER_URL: ""
+MODEL: "qwen3-embedding:8b-q8_0"
+
+API_KEY: 'EMPTY'
+
+PROVIDER: ""

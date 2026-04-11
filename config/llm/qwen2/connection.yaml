@@ -1,0 +1,15 @@
+# The version here installed does not respect the output format ("return letter A or B only"). Super Annoying.
+# cloud pod
+#DISPATCHER_URL: ""
+#API_KEY: 'EMPTY'
+#MODEL: "qwen"
+#PROVIDER: ""
+
+# on-prem pod
+DISPATCHER_URL: ""
+API_KEY: 'EMPTY'
+MODEL: "qwen2.5:32b-instruct-q8_0"
+PROVIDER: ""
+
+# Other available model is a reasoning one:
+# qwen3:32b-q8_0

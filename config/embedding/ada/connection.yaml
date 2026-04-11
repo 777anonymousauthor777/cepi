@@ -1,0 +1,12 @@
+DISPATCHER_URL: ""
+
+INIT_RESPONSE_PATH: "/plt/init"
+RETRIEVE_RESPONSE_PATH: "/plt/retrieve"
+GET_RESPONSE_STATUS_PATH: "/plt/get_last_status"
+
+USE_CASE_ID: ""
+PROVIDER: ""
+
+EMBEDDING_PATH: "/srv/sync/embedding?sv=1"
+EMBEDDING_PATH_ASYNC: "/srv/async/embedding?sv=1"
+MODEL: "text-embedding-ada-002"

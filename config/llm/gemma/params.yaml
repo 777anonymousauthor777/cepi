@@ -1,0 +1,19 @@
+FREQUENCY_PENALTY: 0
+MAX_TOKENS: 5  # this parameter must be set to values larger than 2, otherwise Gemma returns empty string
+PRESENCE_PENALTY: 0
+STREAM: False
+TEMPERATURE: 0
+TIMEOUT: 90
+TOP_P: 0.3
+LOGPROBS: True
+TOP_LOGPROBS: 20
+
+LOGIT_BIAS:
+  CEPI: { }
+  #    "316": 100  # A
+  #    "33":  100  # B
+  #    TBD:   100  # R
+  SIEPI: { }
+#    "340": 100  # Y
+#    "329": 100  # N
+#    TBD:   100  # R

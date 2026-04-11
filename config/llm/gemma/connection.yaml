@@ -1,0 +1,11 @@
+# cloud pod
+#DISPATCHER_URL: ""
+#API_KEY: 'EMPTY'
+#MODEL: "gemma"
+#PROVIDER: ""
+
+# on-prem pod
+DISPATCHER_URL: ""
+API_KEY: 'EMPTY'
+MODEL: "gemma3:27b-it-q8_0"
+PROVIDER: ""

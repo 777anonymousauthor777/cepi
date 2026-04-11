@@ -1,0 +1,8 @@
+DISPATCHER_URL: ""
+
+API_KEY: 'EMPTY'
+MODEL: "qwen3:32b-q8_0"
+PROVIDER: ""
+
+# Other available model is a reasoning one:
+# qwen3:32b-q8_0

@@ -1,0 +1,19 @@
+FREQUENCY_PENALTY: 0
+MAX_TOKENS: 1
+PRESENCE_PENALTY: 0
+STREAM: False
+TEMPERATURE: 0
+TIMEOUT: 90
+TOP_P: 0.3
+LOGPROBS: True
+TOP_LOGPROBS: 20
+
+LOGIT_BIAS:
+  CEPI: { }
+  #    "32": 100  # A
+  #    "33": 100  # B
+  #    "49": 100  # R
+  SIEPI: { }
+#    "56": 100  # Y
+#    "45": 100  # N
+#    "49": 100  # R

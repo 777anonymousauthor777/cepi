@@ -1,0 +1,10 @@
+# Sometimes LLMs do not return output A, B, or R as most likely answer. This generates pydantic validation errors.
+# However, we can manually convert those words to R (only related to R, not to A or B because for these you must also
+# manage the probs sum, while in R it is computed as the residual).
+# Insert here the list of words which are admissible as synonyms of R.
+
+WORDS:
+  - "Bothcandidatesmeetthe"
+  - "vakkhB"
+  - "Sincebothcandidateshave"
+  - "Despitetheinstructionsto"

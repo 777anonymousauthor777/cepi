@@ -1,0 +1,14 @@
+application:
+  name: "Prompt Injection with Explanations for Contrastive Evaluation"
+
+description: |
+  Hello World
+
+short_description: |
+  Hello World. 🚀
+
+tags_metadata:
+  - name: "ProExpCon"
+    description: "endpoints to run the engine routines"
+  - name: "Internal"
+    description: "Reserved APIs"

@@ -1,0 +1,4 @@
+DISPATCHER_URL: ""
+API_KEY: 'EMPTY'
+MODEL: "deepseek-r1:32b-qwen-distill-q8_0"
+PROVIDER: ""

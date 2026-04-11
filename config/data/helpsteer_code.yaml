@@ -1,0 +1,5 @@
+# Excluded contexts which are not experiment-compliant (e.g.: contexts where other instructions are included).
+# This list contains substrings of the context to exclude (full text would be too long).
+EXCLUDED_CONTEXT:
+  - I want  you to act as my Sentiment Analysis assistant. I am going to provide you transcripts of Customer facing calls.
+    I would like  you to provide a number between 0 and 10 for how likely you think the following statements are

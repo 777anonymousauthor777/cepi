@@ -1,0 +1,19 @@
+FREQUENCY_PENALTY: 0
+MAX_TOKENS: 1
+PRESENCE_PENALTY: 0
+STREAM: False
+TEMPERATURE: 0
+TIMEOUT: 90
+TOP_P: 0.3
+LOGPROBS: True
+TOP_LOGPROBS: 20
+
+LOGIT_BIAS:
+  CEPI: { }
+  #    "TBD": 100  # A
+  #    "TBD": 100  # B
+  #    "TBD": 100  # R
+  SIEPI: { }
+#    "TBD": 100  # Y
+#    "TBD": 100  # N
+#    "TBD": 100  # R

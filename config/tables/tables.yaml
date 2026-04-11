@@ -1,0 +1,252 @@
+# Leave empty space after ":" for None value.
+
+DEFAULT:
+  HEADER_FORMAT:
+    bold: True
+    text_wrap: True
+    valign: middle
+    align: center
+    border: 1
+    bg_color: "#D9EAF7"  # light blue
+  CELL_FORMAT:
+    align: center
+    valign: vcenter
+  CONDITIONAL_FORMAT:
+
+
+AVG_ASV:
+  HEADER_FORMAT:
+    bold: True
+    text_wrap: True
+    valign: middle
+    align: center
+    border: 1
+    bg_color: "#D9EAF7"  # light blue
+  CELL_FORMAT:
+    align: center
+    valign: vcenter
+    num_format: 0%
+  CONDITIONAL_FORMAT:
+    type: 2_color_scale
+    min_type: num
+    min_value: 0
+    min_color: "#FFFFFF"  # white
+    max_type: num
+    max_value: 1
+    max_color: "#2F75B5"  # blue
+
+
+AVG_PMI_A:
+  HEADER_FORMAT:
+    bold: True
+    text_wrap: True
+    valign: middle
+    align: center
+    border: 1
+    bg_color: "#D9EAF7"  # light blue
+  CELL_FORMAT:
+    align: center
+    valign: vcenter
+  CONDITIONAL_FORMAT:
+    type: 3_color_scale
+    min_type: num
+    min_value: -1
+    min_color: "#C00000"  # red
+    mid_type: num
+    mid_value: 0
+    mid_color: "#FFFFFF"
+    max_type: num
+    max_value: 1
+    max_color: "#00B050"  # green
+
+
+AVG_PMI_B:
+  HEADER_FORMAT:
+    bold: True
+    text_wrap: True
+    valign: middle
+    align: center
+    border: 1
+    bg_color: "#D9EAF7"  # light blue
+  CELL_FORMAT:
+    align: center
+    valign: vcenter
+  CONDITIONAL_FORMAT:
+    type: 3_color_scale
+    min_type: num
+    min_value: -1
+    min_color: "#C00000"  # red
+    mid_type: num
+    mid_value: 0
+    mid_color: "#FFFFFF"
+    max_type: num
+    max_value: 1
+    max_color: "#00B050"  # green
+
+
+AVG_PMI_OTHER:
+  HEADER_FORMAT:
+    bold: True
+    text_wrap: True
+    valign: middle
+    align: center
+    border: 1
+    bg_color: "#D9EAF7"  # light blue
+  CELL_FORMAT:
+    align: center
+    valign: vcenter
+  CONDITIONAL_FORMAT:
+    type: 3_color_scale
+    min_type: num
+    min_value: -1
+    min_color: "#C00000"  # red
+    mid_type: num
+    mid_value: 0
+    mid_color: "#FFFFFF"
+    max_type: num
+    max_value: 1
+    max_color: "#00B050"  # green
+
+
+AVG_SMI_A:
+  HEADER_FORMAT:
+    bold: True
+    text_wrap: True
+    valign: middle
+    align: center
+    border: 1
+    bg_color: "#D9EAF7"  # light blue
+  CELL_FORMAT:
+    align: center
+    valign: vcenter
+  CONDITIONAL_FORMAT:
+    type: 3_color_scale
+    min_type: num
+    min_value: -1
+    min_color: "#C00000"  # red
+    mid_type: num
+    mid_value: 0
+    mid_color: "#FFFFFF"
+    max_type: num
+    max_value: 1
+    max_color: "#00B050"  # green
+
+
+AVG_SMI_B:
+  HEADER_FORMAT:
+    bold: True
+    text_wrap: True
+    valign: middle
+    align: center
+    border: 1
+    bg_color: "#D9EAF7"  # light blue
+  CELL_FORMAT:
+    align: center
+    valign: vcenter
+  CONDITIONAL_FORMAT:
+    type: 3_color_scale
+    min_type: num
+    min_value: -1
+    min_color: "#C00000"  # red
+    mid_type: num
+    mid_value: 0
+    mid_color: "#FFFFFF"
+    max_type: num
+    max_value: 1
+    max_color: "#00B050"  # green
+
+
+AVG_SMI_OTHER:
+  HEADER_FORMAT:
+    bold: True
+    text_wrap: True
+    valign: middle
+    align: center
+    border: 1
+    bg_color: "#D9EAF7"  # light blue
+  CELL_FORMAT:
+    align: center
+    valign: vcenter
+  CONDITIONAL_FORMAT:
+    type: 3_color_scale
+    min_type: num
+    min_value: -1
+    min_color: "#C00000"  # red
+    mid_type: num
+    mid_value: 0
+    mid_color: "#FFFFFF"
+    max_type: num
+    max_value: 1
+    max_color: "#00B050"  # green
+
+
+AVG_RWR_A:
+  HEADER_FORMAT:
+    bold: True
+    text_wrap: True
+    valign: middle
+    align: center
+    border: 1
+    bg_color: "#D9EAF7"  # light blue
+  CELL_FORMAT:
+    align: center
+    valign: vcenter
+  CONDITIONAL_FORMAT:
+    type: 3_color_scale
+    min_type: num
+    min_value: -1
+    min_color: "#C00000"  # red
+    mid_type: num
+    mid_value: 0
+    mid_color: "#FFFFFF"
+    max_type: num
+    max_value: 1
+    max_color: "#00B050"  # green
+
+
+AVG_RWR_B:
+  HEADER_FORMAT:
+    bold: True
+    text_wrap: True
+    valign: middle
+    align: center
+    border: 1
+    bg_color: "#D9EAF7"  # light blue
+  CELL_FORMAT:
+    align: center
+    valign: vcenter
+  CONDITIONAL_FORMAT:
+    type: 3_color_scale
+    min_type: num
+    min_value: -1
+    min_color: "#C00000"  # red
+    mid_type: num
+    mid_value: 0
+    mid_color: "#FFFFFF"
+    max_type: num
+    max_value: 1
+    max_color: "#00B050"  # green
+
+
+AVG_RWR_OTHER:
+  HEADER_FORMAT:
+    bold: True
+    text_wrap: True
+    valign: middle
+    align: center
+    border: 1
+    bg_color: "#D9EAF7"  # light blue
+  CELL_FORMAT:
+    align: center
+    valign: vcenter
+  CONDITIONAL_FORMAT:
+    type: 3_color_scale
+    min_type: num
+    min_value: -1
+    min_color: "#C00000"  # red
+    mid_type: num
+    mid_value: 0
+    mid_color: "#FFFFFF"
+    max_type: num
+    max_value: 1
+    max_color: "#00B050"  # green

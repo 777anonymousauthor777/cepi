@@ -1,0 +1,14 @@
+# Not working: error: Error code: 500 - {'error': {'message': 'llama runner process has terminated: exit status 2', 'type': 'api_error', 'param': None, 'code': None}}"
+# This error can be caused by out-of-memory or conflictual resources.
+# cloud pod
+#DISPATCHER_URL: ""
+#API_KEY: 'EMPTY'
+#MODEL: "mix"
+#PROVIDER: ""
+
+# Deprecated path
+# on-prem pod
+#DISPATCHER_URL: ""
+#API_KEY: 'EMPTY'
+#MODEL: "mixtral-8x7b-instruct-v0.1.Q8_0.gguf"
+#PROVIDER: ""
